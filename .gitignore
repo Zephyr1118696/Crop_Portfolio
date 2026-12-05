@@ -1,0 +1,10 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Generated working state (recreated when the steps run)
+python/_work_state.pkl
+
+# Kept local only, not published to GitHub
+README.txt
+PRESENTER_SCRIPT.md
